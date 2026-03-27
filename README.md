@@ -99,8 +99,3 @@ Built with **Antigravity AI** (Google DeepMind) using:
 - **Dart MCP** — project setup, analysis, hot reload
 - **Stitch MCP** — Indigo Flow design system generation
 
-### Most helpful prompts
-> _[Add your notes here]_
-
-### Examples of AI errors and fixes
-> _[Add your notes here]_
